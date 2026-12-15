@@ -63,7 +63,6 @@ O sistema deverá contemplar os seguintes perfis:
 
 # 3. Requisitos Funcionais (RF)
 
-Os requisitos funcionais descrevem as funcionalidades e operações que o sistema deverá disponibilizar aos seus usuários.
 
 ## 3.1. Institucional e Serviços
 
@@ -127,7 +126,6 @@ Os requisitos funcionais descrevem as funcionalidades e operações que o sistem
 
 # 4. Requisitos Não Funcionais (RNF)
 
-Os requisitos não funcionais definem as características de qualidade, segurança, desempenho e manutenção que o sistema deverá apresentar.
 
 | Código | Categoria | Descrição |
 |---|---|---|
@@ -148,7 +146,6 @@ Os requisitos não funcionais definem as características de qualidade, seguran�
 
 # 5. Regras de Negócio (RN)
 
-As regras de negócio estabelecem as condições e restrições que deverão ser respeitadas durante a execução das operações do sistema.
 
 ## 5.1. Estabelecimentos e Usuários
 
