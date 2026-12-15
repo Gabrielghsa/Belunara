@@ -6,7 +6,7 @@
 ![Persona 5](C:\Users\ghass\Belunara\docs\imgs\5.jpg)
 
 ## Histórias de Usuários
-[Historia de usuarios](<imgs/Historias de usuário.pdf>)
+![História de usuários](C:\Users\ghass\Belunara\docs\imgs\HS.jpg)
 
 ## Requisitos Funcionais
 
