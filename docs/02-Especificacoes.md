@@ -5,9 +5,9 @@
 <img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/64628b28-ff00-48b6-b10d-ee55e5372289" />
 <img width="1920" height="1080" alt="5" src="https://github.com/user-attachments/assets/28e24ab0-fee5-46b6-815f-13c3a6232179" />
 
-## Historia de Usuário
+## Histórias de Usuário
 
-
+<img width="1124" height="889" alt="HS" src="https://github.com/user-attachments/assets/f3656376-09e6-4fce-9116-5133da610680" />
 
 # Belunara — Especificação de Requisitos
 
@@ -126,6 +126,7 @@ O sistema deverá contemplar os seguintes perfis:
 
 # 4. Requisitos Não Funcionais (RNF)
 
+Os requisitos não funcionais definem as características de qualidade, segurança, desempenho e manutenção que o sistema deverá apresentar.
 
 | Código | Categoria | Descrição |
 |---|---|---|
@@ -226,4 +227,3 @@ As funcionalidades abaixo não fazem parte da implementação inicial, mas estã
 | Funcionalidades financeiras | Etapa 3 |
 
 ---
-
