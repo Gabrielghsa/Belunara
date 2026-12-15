@@ -7,7 +7,7 @@
 
 ## Histórias de Usuário
 
-
+<img width="1124" height="889" alt="HS" src="https://github.com/user-attachments/assets/f3656376-09e6-4fce-9116-5133da610680" />
 
 # Belunara — Especificação de Requisitos
 
