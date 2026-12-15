@@ -9,13 +9,8 @@
 
 <img width="1124" height="889" alt="HS" src="https://github.com/user-attachments/assets/f3656376-09e6-4fce-9116-5133da610680" />
 
+
 # Belunara — Especificação de Requisitos
-
-**Versão:** 1.0  
-**Projeto:** Belunara — Sistema de Gerenciamento de Rede de Salões de Beleza  
-**Documento:** Especificação de Requisitos
-
----
 
 ## 1. Introdução
 
@@ -43,8 +38,6 @@ A plataforma deverá contemplar:
 
 ### 2.1. Perfis de Usuário
 
-O sistema deverá contemplar os seguintes perfis:
-
 | Perfil | Responsabilidade |
 |---|---|
 | Cliente | Consultar serviços, realizar agendamentos, reservar produtos e registrar avaliações. |
@@ -62,7 +55,6 @@ O sistema deverá contemplar os seguintes perfis:
 ---
 
 # 3. Requisitos Funcionais (RF)
-
 
 ## 3.1. Institucional e Serviços
 
@@ -106,26 +98,26 @@ O sistema deverá contemplar os seguintes perfis:
 |---|---|
 | RF-017 | O sistema deverá disponibilizar um catálogo de produtos com informações e quantidades disponíveis para reserva. |
 | RF-018 | O sistema deverá permitir que clientes realizem reservas de produtos disponíveis, informando a data prevista para retirada. |
-| RF-019 | O sistema deverá permitir que funcionários consultem e gerenciem as reservas, registrando a retirada ou o cancelamento. |
-| RF-020 | O sistema deverá atualizar automaticamente o estoque conforme as reservas, retiradas, cancelamentos e expirações. |
+| RF-019 | O sistema deverá permitir que clientes consultem, alterem e cancelem suas próprias reservas, respeitando a disponibilidade do estoque e os prazos estabelecidos. |
+| RF-020 | O sistema deverá permitir que funcionários consultem e gerenciem as reservas, registrando a retirada ou o cancelamento. |
+| RF-021 | O sistema deverá atualizar automaticamente o estoque conforme as reservas, retiradas, cancelamentos e expirações. |
 
 ## 3.6. Avaliações
 
 | Código | Descrição |
 |---|---|
-| RF-021 | O sistema deverá permitir que clientes avaliem opcionalmente os serviços realizados pelos profissionais e o estabelecimento, registrando notas e comentários. |
-| RF-022 | O sistema deverá permitir que a gerência consulte as avaliações recebidas pelo estabelecimento e seus profissionais. |
+| RF-022 | O sistema deverá permitir que clientes avaliem opcionalmente os serviços realizados pelos profissionais e o estabelecimento, registrando notas e comentários. |
+| RF-023 | O sistema deverá permitir que a gerência consulte as avaliações recebidas pelo estabelecimento e seus profissionais. |
 
 ## 3.7. Comunicação
 
 | Código | Descrição |
 |---|---|
-| RF-023 | O sistema deverá enviar notificações aos clientes sobre confirmações, lembretes, alterações e cancelamentos de agendamentos. |
+| RF-024 | O sistema deverá enviar notificações aos clientes sobre confirmações, lembretes, alterações e cancelamentos de agendamentos. |
 
 ---
 
 # 4. Requisitos Não Funcionais (RNF)
-
 
 | Código | Categoria | Descrição |
 |---|---|---|
@@ -145,7 +137,6 @@ O sistema deverá contemplar os seguintes perfis:
 ---
 
 # 5. Regras de Negócio (RN)
-
 
 ## 5.1. Estabelecimentos e Usuários
 
@@ -172,6 +163,7 @@ O sistema deverá contemplar os seguintes perfis:
 | RN-014 | Alterações nos agendamentos deverão respeitar as regras de disponibilidade e ausência de conflitos. |
 | RN-015 | O status de um agendamento deverá representar corretamente sua situação, incluindo confirmação, cancelamento e atendimento realizado. |
 
+
 ## 5.3. Produtos e Reservas
 
 | Código | Descrição |
@@ -182,24 +174,19 @@ O sistema deverá contemplar os seguintes perfis:
 | RN-019 | A retirada do produto deverá concluir a reserva, mantendo a baixa da quantidade no estoque. |
 | RN-020 | A reserva deverá expirar automaticamente às 00:00 do dia seguinte à data prevista para retirada, caso não tenha sido retirada. |
 | RN-021 | Quando uma reserva expirar ou for cancelada, sua quantidade deverá retornar ao estoque disponível. |
-| RN-022 | O sistema não realizará vendas ou pagamentos de produtos no escopo operacional atual. |
+| RN-022 | O cliente poderá alterar ou cancelar suas próprias reservas. Alterações estarão sujeitas à disponibilidade do estoque. |
+| RN-023 | O sistema não realizará vendas ou pagamentos de produtos no escopo operacional atual. |
 
-**Exemplo de expiração de reserva:**
-
-Uma reserva realizada para retirada no dia 10 de janeiro, às 12:00, permanecerá válida até o final desse dia.
-
-Caso o produto não seja retirado, a reserva expirará automaticamente às 00:00 do dia 11 de janeiro, e a quantidade reservada retornará ao estoque disponível.
-
-A expiração deverá ocorrer automaticamente, independentemente de o sistema estar sendo utilizado por algum funcionário ou cliente naquele momento.
 
 ## 5.4. Avaliações
 
 | Código | Descrição |
 |---|---|
-| RN-023 | A avaliação será opcional para o cliente após a realização do atendimento. |
-| RN-024 | O cliente poderá avaliar separadamente o profissional responsável pelo atendimento e o estabelecimento. |
-| RN-025 | Somente clientes que realizaram o atendimento poderão registrar avaliações relacionadas a ele. |
-| RN-026 | As avaliações deverão utilizar uma escala de notas definida pelo sistema e poderão conter comentários. |
+| RN-024 | A avaliação será opcional para o cliente após a realização do atendimento. |
+| RN-025 | O cliente poderá avaliar separadamente o profissional responsável pelo atendimento e o estabelecimento. |
+| RN-026 | Somente clientes que realizaram o atendimento poderão registrar avaliações relacionadas a ele. |
+| RN-027 | As avaliações deverão utilizar uma escala de 1 a 5 estrelas e poderão conter comentários. |
+| RN-028 | Após o envio, as avaliações não poderão ser editadas ou excluídas pelo cliente. |
 
 As avaliações do profissional e do estabelecimento serão independentes. O cliente poderá avaliar somente o profissional, somente o estabelecimento ou ambos.
 
@@ -207,8 +194,8 @@ As avaliações do profissional e do estabelecimento serão independentes. O cli
 
 | Código | Descrição |
 |---|---|
-| RN-027 | O processamento de pagamentos não fará parte das funcionalidades operacionais da versão atual. |
-| RN-028 | A plataforma deverá manter sua estrutura preparada para futuras integrações financeiras e expansão da rede de estabelecimentos. |
+| RN-029 | O processamento de pagamentos não fará parte das funcionalidades operacionais da versão atual. |
+| RN-030 | A plataforma deverá manter sua estrutura preparada para futuras integrações financeiras e expansão da rede de estabelecimentos. |
 
 ---
 
