@@ -126,7 +126,6 @@ O sistema deverá contemplar os seguintes perfis:
 
 # 4. Requisitos Não Funcionais (RNF)
 
-Os requisitos não funcionais definem as características de qualidade, segurança, desempenho e manutenção que o sistema deverá apresentar.
 
 | Código | Categoria | Descrição |
 |---|---|---|
