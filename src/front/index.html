@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belunara - Beleza Feminina</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header id="cabecalho">
+        <nav id="cabecalho_nav">
+            <a id="cabecalho_nav__imgLogo" href="index.html"><img id="cabecalho_nav__logo" src="imgs/logo-temp.jpg"
+                    alt="Logo Belunara"></a>
+            <ul id="cabecalho_nav__ul">
+                <li class="cabecalho_nav__li"><a class="cabecalho_nav__links" href="#">Início</a></li>
+                <li class="cabecalho_nav__li"><a class="cabecalho_nav__links" href="#">Serviços</a></li>
+                <li class="cabecalho_nav__li"><a class="cabecalho_nav__links" href="#">Profissionais</a></li>
+                <li class="cabecalho_nav__li"><a class="cabecalho_nav__links" href="#">Galeria</a></li>
+                <li class="cabecalho_nav__li"><a class="cabecalho_nav__links" href="#">Contato</a></li>
+                <li class="cabecalho_nav__li"><a class="cabecalho_nav__links" id="link-agendar" href="#">Agendar</a>
+                </li>
+                <li class="cabecalho_nav__li">
+                    <a class="cabecalho_nav__links" href="https://www.instagram.com/ghassis_santos/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Acessar o perfil">
+                        <i class="icone-perfil fa-solid fa-circle-user"></i>
+                    </a>
+                </li>
+            </ul>
+            <button type="button" id="botao_abrir_sidebar" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <aside id="sidebar" aria-label="Menu lateral">
+            <div class="sidebar-inner">
+                <div class="sidebar_header">
+                    <button type="button" id="btn-fechar-sidebar" class="sidebar_botao__fechar" aria-label="Fechar menu">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <ul id="sidebar_ul">
+                    <li>
+                        <a class="cabecalho_nav__links" href="#">Início</a>
+                    </li>
+                    <li>
+                        <a class="cabecalho_nav__links" href="#">Agendar</a>
+                    </li>
+                    <li>
+                        <a class="cabecalho_nav__links" href="#">Serviços</a>
+                    </li>
+                    <li>
+                        <a class="cabecalho_nav__links" href="#">Profissionais</a>
+                    </li>
+                    <li>
+                        <a class="cabecalho_nav__links" href="#">Galeria</a>
+                    </li>
+                    <li>
+                        <a class="cabecalho_nav__links" href="#">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+    </header>
+    <main id="container">
+        <section id="container_banner">
+            <img id="container_banner__img" src="imgs/banner-temp.jpg" alt="banner">
+            <p id="container_banner_frase">Belunara</p>
+            <nav id="container_banner_nav" aria-label="redes sociais">
+                <ul id="container_banner_nav__ul">
+                    <li class="banner_nav__links">
+                        <a href="https://www.instagram.com/ghassis_santos/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="banner_nav__links">
+                        <a href="https://www.instagram.com/ghassis_santos/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="banner_nav__links">
+                        <a href="https://www.instagram.com/ghassis_santos/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+    </main>
+    <script src="js/index.js" defer></script>
+</body>
+</html>
