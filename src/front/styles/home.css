@@ -1,14 +1,10 @@
-/* ==========================================================================
-   BELUNARA — Estilos Exclusivos da Página Inicial (Home)
-   ========================================================================== */
+
 
 main {
     padding-top: var(--altura-cabecalho);
 }
 
-/* --------------------------------------------------------------------------
-   Banner Principal (Hero)
-   -------------------------------------------------------------------------- */
+
 
 .hero-banner {
     position: relative;
@@ -72,7 +68,7 @@ main {
     opacity: 0;
 }
 
-/* Quando o tema escuro estiver ativo */
+
 body.dark .hero-banner::before {
     opacity: 0;
 }
@@ -171,9 +167,6 @@ body.dark .hero-banner::after {
     transform: translateY(-3px);
 }
 
-/* --------------------------------------------------------------------------
-   Faixa Marquee (Carrossel Contínuo de Especialidades)
-   -------------------------------------------------------------------------- */
 @keyframes marquee-deslizar {
     from {
         transform: translateX(0);
@@ -224,9 +217,6 @@ body.dark .hero-banner::after {
     opacity: 0.9;
 }
 
-/* --------------------------------------------------------------------------
-   Seções da Home
-   -------------------------------------------------------------------------- */
 .secao-home {
     padding-block: var(--espaco-2xl);
     transition: 0.9s ease;
@@ -244,9 +234,7 @@ body.dark .hero-banner::after {
     gap: 28px;
 }
 
-/* --------------------------------------------------------------------------
-   Seção Nossos Profissionais
-   -------------------------------------------------------------------------- */
+
 .section_profissionais {
     display: grid;
     grid-template-columns: 1.05fr 0.95fr;

@@ -1,10 +1,3 @@
-/**
- * Belunara — Comportamento da Sidebar Responsiva
- * Gerencia abertura, fechamento, acessibilidade (ARIA + foco) e eventos de teclado.
- */
-
-
-
 (() => {
     const btnAbrir = document.getElementById('botao_abrir_sidebar');
     const sidebar = document.getElementById('sidebar');

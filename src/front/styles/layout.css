@@ -1,6 +1,4 @@
-/* ==========================================================================
-   BELUNARA — Layout Compartilhado (Container, Header, Sidebar e Rodapé)
-   ========================================================================== */
+
 
 .container {
     width: 100%;
@@ -10,9 +8,7 @@
     transition: 0.9s ease;
 }
 
-/* --------------------------------------------------------------------------
-   Cabeçalho e Navegação Principal
-   -------------------------------------------------------------------------- */
+
 #cabecalho {
     position: fixed;
     top: 0;
@@ -189,9 +185,6 @@
     color: var(--cor-texto-sobre-destaque);
 }
 
-/* --------------------------------------------------------------------------
-   Sidebar Responsiva e Overlay
-   -------------------------------------------------------------------------- */
 .sidebar-overlay {
     position: fixed;
     inset: 0;
@@ -333,9 +326,6 @@
     background-color: var(--cor-tercearia-light);
 }
 
-/* --------------------------------------------------------------------------
-   Rodapé (Belunara)
-   -------------------------------------------------------------------------- */
 .footer-belunara {
     background-color: var(--cor-superficie);
     color: var(--cor-texto-principal);
@@ -554,9 +544,6 @@
     transition: 0.9s ease;
 }
 
-/* --------------------------------------------------------------------------
-   Responsividade do Layout Compartilhado
-   -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
     #cabecalho_nav__ul,
     .cabecalho-acoes {

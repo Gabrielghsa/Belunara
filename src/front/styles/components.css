@@ -1,10 +1,4 @@
-/* ==========================================================================
-   BELUNARA — Componentes Reutilizáveis (Botões, Títulos de Seção e Cards)
-   ========================================================================== */
 
-/* --------------------------------------------------------------------------
-   Botões
-   -------------------------------------------------------------------------- */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -84,9 +78,7 @@
     transition: 0.9s ease;
 }
 
-/* --------------------------------------------------------------------------
-   Cabeçalho de Seção
-   -------------------------------------------------------------------------- */
+
 .secao-cabecalho {
     max-width: 680px;
     margin: 0 auto var(--espaco-lg);
@@ -129,9 +121,6 @@
     transition: 0.9s ease;
 }
 
-/* --------------------------------------------------------------------------
-   Cards (Categorias e Serviços)
-   -------------------------------------------------------------------------- */
 .card {
     position: relative;
     display: flex;
@@ -234,7 +223,7 @@
     transition: 0.9s ease;
 }
 
-/* Variante compacta para cards de categoria */
+
 .card--categoria .card-conteudo {
     align-items: center;
     text-align: center;
