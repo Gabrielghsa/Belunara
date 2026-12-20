@@ -1,40 +1,85 @@
-const btnSidebar = document.getElementById('botao_abrir_sidebar')
-const sideBar = document.getElementById('sidebar')
-const btnFecharSidebar = document.getElementById('btn-fechar-sidebar')
+/**
+ * Belunara — Comportamento da Sidebar Responsiva
+ * Gerencia abertura, fechamento, acessibilidade (ARIA + foco) e eventos de teclado.
+ */
+(() => {
+    const btnAbrir = document.getElementById('botao_abrir_sidebar');
+    const sidebar = document.getElementById('sidebar');
+    const btnFechar = document.getElementById('btn-fechar-sidebar');
+    const overlay = document.getElementById('sidebar-overlay');
 
-btnSidebar.addEventListener('click', () => {
-    console.log('Botão clicado!')
-    console.log(sideBar.classList)
-    sideBar.classList.add('sidebar-aberto')
-    btnSidebar.setAttribute('aria-expanded', 'true')
-})
+    if (!btnAbrir || !sidebar || !btnFechar) {
+        return;
+    }
 
-btnFecharSidebar.addEventListener('click', () => {
-    sideBar.classList.remove('sidebar-aberto')
-    btnSidebar.setAttribute('aria-expanded', 'false')
-})
+    const BREAKPOINT_DESKTOP = 1024;
+    let menuAberto = false;
 
+    function abrirSidebar() {
+        if (menuAberto) {
+            return;
+        }
 
-/* const frases = [ "AGENDE SEU HORÁRIO AGORA MESMO - BELUNARA - ONDE A BELEZA SE TRANSFORMA", "AGENDE SEU HORÁRIO AGORA MESMO - BELUNARA - ONDE A BELEZA SE TRANSFORMA"]
-const texto = document.getElementById('texto-carrosel')
-const carroselText = document.getElementById('carrosel')
-let indice = 0;
+        menuAberto = true;
+        sidebar.classList.add('sidebar-aberto');
+        sidebar.setAttribute('aria-hidden', 'false');
+        btnAbrir.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('menu-aberto');
 
-function renderizar() {
-    texto.textContent = frases[indice]
-}
+        if (overlay) {
+            overlay.classList.add('ativo');
+            overlay.setAttribute('aria-hidden', 'false');
+        }
 
-function carrosel() {
-    indice = (indice + 1);
-    if (indice === frases.length)
-        indice = 0;
-    renderizar();
-}
+        requestAnimationFrame(() => {
+            btnFechar.focus();
+        });
+    }
 
-let timer = setInterval(carrosel, 1000)
-carroselText.addEventListener('mouseenter', () => clearInterval(timer))
-carroselText.addEventListener('mouseleave', () => {
-    timer = setInterval(carrosel, 1000)
-})
-renderizar() */
+    function fecharSidebar(retornarFoco = true) {
+        if (!menuAberto) {
+            return;
+        }
 
+        menuAberto = false;
+        sidebar.classList.remove('sidebar-aberto');
+        sidebar.setAttribute('aria-hidden', 'true');
+        btnAbrir.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-aberto');
+
+        if (overlay) {
+            overlay.classList.remove('ativo');
+            overlay.setAttribute('aria-hidden', 'true');
+        }
+
+        if (retornarFoco) {
+            btnAbrir.focus();
+        }
+    }
+
+    btnAbrir.addEventListener('click', abrirSidebar);
+    btnFechar.addEventListener('click', () => fecharSidebar(true));
+
+    if (overlay) {
+        overlay.addEventListener('click', () => fecharSidebar(true));
+    }
+
+    // Fecha o menu ao navegar para qualquer âncora interna
+    sidebar.querySelectorAll('a[href]').forEach((link) => {
+        link.addEventListener('click', () => fecharSidebar(false));
+    });
+
+    // Fecha o menu ao pressionar Escape
+    document.addEventListener('keydown', (evento) => {
+        if (evento.key === 'Escape' && menuAberto) {
+            fecharSidebar(true);
+        }
+    });
+
+    // Fecha automaticamente caso a janela volte ao modo desktop
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > BREAKPOINT_DESKTOP && menuAberto) {
+            fecharSidebar(false);
+        }
+    });
+})();

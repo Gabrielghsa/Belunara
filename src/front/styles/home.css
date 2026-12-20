@@ -1,0 +1,347 @@
+/* ==========================================================================
+   BELUNARA — Estilos Exclusivos da Página Inicial (Home)
+   ========================================================================== */
+
+main {
+    padding-top: var(--altura-cabecalho);
+}
+
+/* --------------------------------------------------------------------------
+   Banner Principal (Hero)
+   -------------------------------------------------------------------------- */
+.hero-banner {
+    position: relative;
+    min-height: clamp(500px, calc(100svh - var(--altura-cabecalho) - 48px), 740px);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: var(--cor-superficie-rosa);
+}
+
+.hero-banner__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 62% 28%;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        95deg,
+        rgba(255, 241, 246, 0.96) 0%,
+        rgba(255, 241, 246, 0.88) 44%,
+        rgba(255, 241, 246, 0.35) 72%,
+        rgba(255, 241, 246, 0.10) 100%
+    );
+    z-index: 1;
+}
+
+.hero-conteudo {
+    position: relative;
+    z-index: 2;
+    max-width: 560px;
+    padding-block: var(--espaco-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.hero-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: var(--raio-pill);
+    background-color: rgba(255, 255, 255, 0.86);
+    border: 1px solid var(--cor-borda-media);
+    color: var(--cor-destaque-ativo);
+    font-size: var(--texto-xs);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hero-titulo {
+    font-size: var(--texto-hero);
+    font-weight: 700;
+    color: var(--cor-destaque-principal-light);
+    letter-spacing: 0.02em;
+    line-height: 1.05;
+}
+
+.hero-descricao {
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
+    color: var(--cor-texto-principal);
+    line-height: 1.65;
+    max-width: 48ch;
+}
+
+.hero-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.hero-redes {
+    margin-top: 12px;
+}
+
+.hero-redes__ul {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero-redes__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.88);
+    border: 1px solid var(--cor-borda-media);
+    color: var(--cor-destaque-principal-light);
+    font-size: 1.15rem;
+    box-shadow: var(--sombra-sm);
+    transition:
+        background-color var(--transicao-padrao),
+        color var(--transicao-padrao),
+        transform var(--transicao-rapida),
+        border-color var(--transicao-padrao);
+}
+
+.hero-redes__link:hover,
+.hero-redes__link:focus-visible {
+    background-color: var(--cor-destaque-principal-light);
+    border-color: var(--cor-destaque-principal-light);
+    color: var(--cor-texto-sobre-destaque);
+    transform: translateY(-3px);
+}
+
+/* --------------------------------------------------------------------------
+   Faixa Marquee (Carrossel Contínuo de Especialidades)
+   -------------------------------------------------------------------------- */
+@keyframes marquee-deslizar {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.marquee-bar {
+    background-color: var(--cor-destaque-principal-light);
+    color: var(--cor-texto-sobre-destaque);
+    padding: 14px 0;
+    overflow: hidden;
+    border-block: 1px solid var(--cor-destaque-hover);
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-deslizar 28s linear infinite;
+}
+
+.marquee-bar:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+.marquee-grupo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.marquee-grupo span {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    padding-inline: 22px;
+    white-space: nowrap;
+}
+
+.marquee-grupo .separacao {
+    color: var(--cor-tercearia-light);
+    padding-inline: 0;
+    opacity: 0.9;
+}
+
+/* --------------------------------------------------------------------------
+   Seções da Home
+   -------------------------------------------------------------------------- */
+.secao-home {
+    padding-block: var(--espaco-2xl);
+}
+
+.secao-home--suave {
+    background-color: var(--cor-superficie-suave);
+    border-block: 1px solid var(--cor-borda-suave);
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* --------------------------------------------------------------------------
+   Seção Nossos Profissionais
+   -------------------------------------------------------------------------- */
+.section_profissionais {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    padding: clamp(1.75rem, 4vw, 3.25rem);
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda-suave);
+    border-radius: var(--raio-lg);
+    box-shadow: var(--sombra-md);
+}
+
+.profissionais-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.profissionais-texto .secao-tag {
+    margin-bottom: 0;
+}
+
+.profissionais-texto h2 {
+    font-size: var(--texto-xl);
+    color: var(--cor-texto-principal);
+}
+
+.profissionais-texto p {
+    font-size: var(--texto-base);
+    color: var(--cor-texto-secundario);
+    line-height: 1.75;
+}
+
+.profissionais-destaques {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-block: 4px 8px;
+}
+
+.profissionais-destaques li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border-radius: var(--raio-pill);
+    background-color: var(--cor-superficie-rosa);
+    color: var(--cor-destaque-ativo);
+    font-size: var(--texto-xs);
+    font-weight: 600;
+}
+
+.profissionais-destaques i {
+    color: var(--cor-destaque-principal-light);
+}
+
+.profissionais-midia {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--raio-md);
+    overflow: hidden;
+    border: 4px solid var(--cor-superficie-rosa);
+    box-shadow: var(--sombra-md);
+}
+
+.profissionais-midia img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --------------------------------------------------------------------------
+   Responsividade da Página Inicial
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    .grid-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .section_profissionais {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .profissionais-midia {
+        order: -1;
+        max-height: 420px;
+    }
+}
+
+@media (max-width: 768px) {
+    .secao-home {
+        padding-block: var(--espaco-xl);
+    }
+
+    .hero-banner {
+        min-height: 520px;
+        align-items: flex-end;
+    }
+
+    .hero-banner__img {
+        object-position: 65% 20%;
+    }
+
+    .hero-banner::after {
+        background: linear-gradient(
+            180deg,
+            rgba(255, 241, 246, 0.25) 0%,
+            rgba(255, 241, 246, 0.82) 45%,
+            rgba(255, 241, 246, 0.96) 100%
+        );
+    }
+
+    .hero-conteudo {
+        padding-block: 36px 40px;
+        max-width: 100%;
+    }
+
+    .marquee-grupo span {
+        font-size: 0.75rem;
+        letter-spacing: 0.18em;
+        padding-inline: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-acoes {
+        width: 100%;
+    }
+
+    .hero-acoes .btn {
+        flex: 1 1 auto;
+    }
+
+    .profissionais-texto .btn {
+        width: 100%;
+    }
+}
