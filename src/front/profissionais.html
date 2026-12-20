@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Belunara — Salão de beleza feminino. Conheça nossos serviços, profissionais e agende seu momento de cuidado.">
+    <title>Belunara — Beleza Feminina</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DB2777'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='bold' fill='%23ffffff'%3EB%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/home.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <header id="cabecalho">
+        <nav id="cabecalho_nav" class="container" aria-label="Navegação principal">
+            <a class="cabecalho-marca" href="#inicio" aria-label="Belunara — Voltar ao início">
+                <img id="cabecalho_nav__logo" src="imgs/logo-temp.jpg" alt="Logotipo Belunara" width="44" height="44">
+                <span class="cabecalho-marca__nome">Belunara</span>
+            </a>
+
+            <ul id="cabecalho_nav__ul">
+                <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
+                    <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
+                    <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
+                    <!-- <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li> -->
+                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+            </ul>
+
+            <div class="cabecalho-acoes">
+                <a class="link-agendar" href="#servicos">Agendar</a>
+                <a class="link-perfil" href="#contato" aria-label="Acessar perfil e informações de contato">
+                    <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                </a>
+                <button id="toggle" class="link-perfil">
+                    <i id="icone-tema" class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+
+
+            <button type="button" id="botao_abrir_sidebar" aria-label="Abrir menu de navegação" aria-expanded="false"
+                aria-controls="sidebar">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <aside id="sidebar" aria-label="Menu lateral de navegação" aria-hidden="true">
+        <div class="sidebar-inner">
+            <div class="sidebar_header">
+                <span class="sidebar-titulo">Belunara</span>
+                <button type="button" id="btn-fechar-sidebar" class="sidebar_botao__fechar"
+                    aria-label="Fechar menu de navegação">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <nav aria-label="Links do menu lateral">
+                <ul id="sidebar_ul">
+                    <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
+                    <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
+                    <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
+                    <!-- <li><a class="cabecalho_nav__links" href="servicos.html">Serviços</a></li> -->
+                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-rodape">
+                <a class="link-agendar" href="#servicos">Agendar horário</a>
+                <a class="sidebar-perfil-link" href="#contato">
+                    <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                    <span>Minha Conta</span>
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <main id="conteudo-principal">
+        <section id="inicio" class="hero-banner" aria-labelledby="hero-titulo">
+            <img class="hero-banner__img" src="imgs/profissionais.jpg"
+                alt="Modelo com cabelos rosados em movimento representando a beleza feminina no Belunara" width="1920"
+                height="1275">
+
+            <div class="container">
+                <div class="hero-conteudo">
+                    <span class="hero-etiqueta">Salão de Beleza Feminina</span>
+                    <h1 id="hero-titulo" class="hero-titulo">Nossos Profissionais</h1>
+                    <p class="hero-descricao"></p>
+
+                    <nav class="hero-redes" aria-label="Redes sociais do Belunara">
+                        <ul class="hero-redes__ul">
+                            <li>
+                                <a class="hero-redes__link" href="https://www.instagram.com/ghassis_santos/"
+                                    target="_blank" rel="noopener noreferrer" aria-label="Instagram do Belunara">
+                                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="hero-redes__link" href="#contato" aria-label="Facebook do Belunara">
+                                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="hero-redes__link" href="#contato" aria-label="WhatsApp do Belunara">
+                                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias" class="secao-home" aria-labelledby="titulo-categorias">
+            <div class="container">
+                <header class="secao-cabecalho">
+                    <span class="secao-tag">Nossa Equipe</span>
+                    <h2 id="titulo-categorias" class="secao-titulo">Profissionais </h2>
+                    <p class="secao-subtitulo">
+                        Por trás de cada transformação, existem profissionais dedicados a cuidar de você com carinho, 
+                        talento e atenção a cada detalhe. 💗
+                    </p>
+                </header>
+
+                <div class="grid-cards">
+                    <article class="card card--categoria">
+                        <div class="card-media">
+                            <img class="card-img" src="imgs/alisado.jpg"
+                                alt="Cabelo longo alisado e luminoso após tratamento capilar" loading="lazy"
+                                decoding="async" width="640" height="960">
+                        </div>
+                        <div class="card-conteudo">
+                            <h3 class="card-titulo">Nome P1</h3>
+                            <p class="card-categoria-desc">Descrição sobre ele</p>
+                            
+                        </div>
+                    </article>
+
+                    <article class="card card--categoria">
+                        <div class="card-media">
+                            <img class="card-img" src="imgs/cachos.jpg"
+                                alt="Cabelos cacheados definidos sendo finalizados com difusor" loading="lazy"
+                                decoding="async" width="960" height="671">
+                        </div>
+                        <div class="card-conteudo">
+                            <h3 class="card-titulo">Nome P2</h3>
+                            <p class="card-categoria-desc">Descrição...</p>
+                        </div>
+                    </article>
+
+                    <article class="card card--categoria">
+                        <div class="card-media">
+                            <img class="card-img" src="imgs/escova.jpg"
+                                alt="Profissional modelando cabelo com escova e secador" loading="lazy"
+                                decoding="async" width="960" height="641">
+                        </div>
+                        <div class="card-conteudo">
+                            <h3 class="card-titulo">Nome P3</h3>
+                            <p class="card-categoria-desc">Descrição...</p>
+                        </div>
+                    </article>
+
+                    <article class="card card--categoria">
+                        <div class="card-media">
+                            <img class="card-img" src="imgs/hidratacao.jpg"
+                                alt="Cliente recebendo tratamento de hidratação capilar no lavatório" loading="lazy"
+                                decoding="async" width="960" height="640">
+                        </div>
+                        <div class="card-conteudo">
+                            <h3 class="card-titulo">Nome P4</h3>
+                            <p class="card-categoria-desc">Descrição</p>
+                        </div>
+                    </article>
+
+                    <article class="card card--categoria">
+                        <div class="card-media">
+                            <img class="card-img" src="imgs/sobrancelha.jpg"
+                                alt="Design delicado de sobrancelha realizado por especialista" loading="lazy"
+                                decoding="async" width="960" height="640">
+                        </div>
+                        <div class="card-conteudo">
+                            <h3 class="card-titulo">Nome P5</h3>
+                            <p class="card-categoria-desc">Descrição...</p>
+                        </div>
+                    </article>
+
+                    <article class="card card--categoria">
+                        <div class="card-media">
+                            <img class="card-img" src="imgs/equipe-salao.jpg"
+                                alt="Ambiente interno acolhedor do salão Belunara com poltronas rosadas" loading="lazy"
+                                decoding="async" width="1200" height="800">
+                        </div>
+                        <div class="card-conteudo">
+                            <h3 class="card-titulo">Nome P6</h3>
+                            <p class="card-categoria-desc">Descrição</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+     <footer id="contato" class="footer-belunara">
+        <div class="container">
+            <div class="footer-conteudo">
+                <div class="footer-identidade">
+                    <div class="footer-logo">
+                        <h2>Belunara</h2>
+                        <span aria-hidden="true"></span>
+                    </div>
+                    <p>Sua Beleza<br>Seu Momento<br>Seu Brilho!</p>
+                    <a href="#servicos" class="footer-agendar">Agende seu horário</a>
+                </div>
+
+                <nav class="footer-navegacao" aria-label="Links do rodapé">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#categorias">Categorias</a></li>
+                        <li><a href="#profissionais">Profissionais</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-contato">
+                    <h3>Contato e localização</h3>
+                    <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Rua das Flores, 123</p>
+                    <p class="footer-cidade">Igarapé – MG</p>
+                    <p><i class="fa-solid fa-phone" aria-hidden="true"></i>(31) 4002-8922</p>
+                    <p><i class="fa-solid fa-envelope" aria-hidden="true"></i>contato@belunara.com.br</p>
+                </div>
+
+                <div class="footer-funcionamento">
+                    <h3>Funcionamento</h3>
+                    <p>Segunda a sexta: 09h às 19h</p>
+                    <p>Sábado: 09h às 17h</p>
+                    <p>Domingo: fechado</p>
+
+                    <h3 class="footer-titulo-redes">Siga nossas redes</h3>
+                    <div class="footer-icones">
+                        <a href="https://www.instagram.com/ghassis_santos/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram do Belunara">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contato" aria-label="Facebook do Belunara">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contato" aria-label="WhatsApp do Belunara">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-final">
+                <div class="footer-links-legais">
+                    <a href="#contato">Política de privacidade</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="#contato">Termos de uso</a>
+                </div>
+                <p>© 2026 Belunara. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js" defer></script>
+</body>
+
+</html>

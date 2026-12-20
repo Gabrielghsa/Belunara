@@ -260,6 +260,10 @@ body.dark .hero-banner::after {
     transition: 0.9s ease;
 }
 
+.section_profissionais:hover{
+    transform: translateY(-20px);
+}
+
 .profissionais-texto {
     display: flex;
     flex-direction: column;
