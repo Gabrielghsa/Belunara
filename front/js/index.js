@@ -115,32 +115,32 @@ if(nomeServico && descricao){
     if(nomeServico == 'Alisamento'){
         tituloServico.textContent = nomeServico
         servicoDescricao.textContent = 'Conquiste fios mais alinhados, disciplinados e com movimento natural. Um tratamento pensado para reduzir o volume e proporcionar praticidade ao seu dia a dia.'
-        imgDetalhesServico.src = "imgs/alisado.jpg"
+        imgDetalhesServico.src = "front/imgs/alisado.jpg"
     }
     if(nomeServico === 'Cachos'){
         tituloServico.textContent = nomeServico
         servicoDescricao.textContent = 'Valorize a beleza natural dos seus cachos! Uma finalização especial para definir, dar movimento e realçar a textura dos fios.'
-        imgDetalhesServico.src = "imgs/cachos.jpg"
+        imgDetalhesServico.src = "front/imgs/cachos.jpg"
     }
     if(nomeServico === 'Escova'){
         tituloServico.textContent = nomeServico
         servicoDescricao.textContent = 'Cabelos alinhados, macios e com aquele acabamento impecável. Uma escova feita para proporcionar leveza, brilho e movimento aos fios.'
-        imgDetalhesServico.src = "imgs/escova.jpg"
+        imgDetalhesServico.src = "front/imgs/escova.jpg"
     }
     if(nomeServico === 'Hidratação'){
         tituloServico.textContent = nomeServico
         servicoDescricao.textContent = 'Devolva a vitalidade aos seus cabelos! Um cuidado especial para repor a umidade dos fios, melhorar a maciez e proporcionar mais brilho.'
-        imgDetalhesServico.src = "imgs/hidratacao.jpg"
+        imgDetalhesServico.src = "front/imgs/hidratacao.jpg"
     }
     if(nomeServico === 'Design de Sombrancelha'){
         tituloServico.textContent = nomeServico
         servicoDescricao.textContent = 'Realce sua expressão com sobrancelhas harmoniosas e bem definidas. Um design pensado para valorizar seus traços e respeitar o formato natural do seu rosto.'
-        imgDetalhesServico.src = "imgs/sobrancelha.jpg"
+        imgDetalhesServico.src = "front/imgs/sobrancelha.jpg"
     }
     if(nomeServico === 'Ritual Belunara'){
         tituloServico.textContent = nomeServico
         servicoDescricao.textContent = 'Uma experiência completa de cuidado e beleza! Combine hidratação, escova e finalização em um único atendimento para deixar seus cabelos macios, brilhantes e com um visual renovado.'
-        imgDetalhesServico.src = "imgs/banner-temp.jpg"
+        imgDetalhesServico.src = "front/imgs/banner-temp.jpg"
     }
 
 }
