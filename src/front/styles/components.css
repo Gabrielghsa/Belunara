@@ -73,6 +73,7 @@
         background-color var(--transicao-padrao),
         transform var(--transicao-rapida),
         box-shadow var(--transicao-padrao);
+        transition: 0.9s ease;
 }
 
 .btn-card:hover,
@@ -80,6 +81,7 @@
     background-color: var(--cor-destaque-hover);
     transform: translateY(-2px);
     box-shadow: var(--sombra-btn-hover);
+    transition: 0.9s ease;
 }
 
 /* --------------------------------------------------------------------------
@@ -89,6 +91,7 @@
     max-width: 680px;
     margin: 0 auto var(--espaco-lg);
     text-align: center;
+    transition: 0.9s ease;
 }
 
 .secao-tag {
@@ -103,6 +106,7 @@
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
+    transition: 0.9s ease;
 }
 
 .secao-titulo {
@@ -110,12 +114,14 @@
     font-weight: 700;
     color: var(--cor-texto-principal);
     margin-bottom: 10px;
+    transition: 0.9s ease;
 }
 
 .secao-subtitulo {
     font-size: var(--texto-base);
     color: var(--cor-texto-secundario);
     line-height: 1.6;
+    transition: 0.9s ease;
 }
 
 /* --------------------------------------------------------------------------
@@ -135,6 +141,7 @@
         transform var(--transicao-padrao),
         box-shadow var(--transicao-padrao),
         border-color var(--transicao-padrao);
+        transition: 0.9s ease;
 }
 
 .card::before {
@@ -189,18 +196,21 @@
     flex: 1;
     padding: 22px 22px 24px;
     gap: 10px;
+    transition: 0.9s ease;
 }
 
 .card-titulo {
     font-size: 1.35rem;
     font-weight: 700;
     color: var(--cor-texto-principal);
+    transition: 0.9s ease;
 }
 
 .card-bio {
     font-size: var(--texto-sm);
     color: var(--cor-texto-secundario);
     line-height: 1.55;
+    transition: 0.9s ease;
 }
 
 .card-rodape {
@@ -209,12 +219,14 @@
     display: flex;
     flex-direction: column;
     gap: 14px;
+    transition: 0.9s ease;
 }
 
 .card-preco {
     font-size: 1.05rem;
     font-weight: 700;
     color: var(--cor-destaque-ativo);
+    transition: 0.9s ease;
 }
 
 /* Variante compacta para cards de categoria */
@@ -232,4 +244,5 @@
 .card-categoria-desc {
     font-size: var(--texto-xs);
     color: var(--cor-texto-secundario);
+    transition: 0.9s ease;
 }

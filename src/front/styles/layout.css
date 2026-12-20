@@ -7,6 +7,7 @@
     max-width: var(--largura-container);
     margin-inline: auto;
     padding-inline: var(--padding-lateral);
+    transition: 0.9s ease;
 }
 
 /* --------------------------------------------------------------------------
@@ -24,6 +25,7 @@
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--cor-borda-suave);
     box-shadow: var(--sombra-sm);
+    transition: 0.9s ease;
 }
 
 #cabecalho_nav {
@@ -125,6 +127,7 @@
         background-color var(--transicao-padrao),
         transform var(--transicao-rapida),
         box-shadow var(--transicao-padrao);
+        transition: 0.9s ease;
 }
 
 .link-agendar::after {
@@ -337,6 +340,7 @@
     color: var(--cor-texto-principal);
     padding: var(--espaco-xl) 0 var(--espaco-lg);
     border-top: 2px solid var(--cor-tercearia-light);
+    transition: 0.9s ease;
 }
 
 .footer-conteudo {
@@ -344,12 +348,14 @@
     grid-template-columns: 1.3fr 0.85fr 1.15fr 1.1fr;
     gap: 40px;
     align-items: start;
+    transition: 0.9s ease;
 }
 
 .footer-logo h2 {
     font-size: 2rem;
     letter-spacing: 0.08em;
     color: var(--cor-destaque-ativo);
+    transition: 0.9s ease;
 }
 
 .footer-logo span {
@@ -363,6 +369,7 @@
     );
     margin-top: 10px;
     border-radius: var(--raio-pill);
+    transition: 0.9s ease;
 }
 
 .footer-identidade > p {
@@ -371,6 +378,7 @@
     margin: 16px 0 20px;
     font-weight: 500;
     line-height: 1.65;
+    transition: 0.9s ease;
 }
 
 .footer-agendar {
@@ -389,6 +397,7 @@
         background-color var(--transicao-padrao),
         transform var(--transicao-rapida),
         box-shadow var(--transicao-padrao);
+        transition: 0.9s ease;
 }
 
 .footer-agendar:hover,
@@ -396,6 +405,7 @@
     background-color: var(--cor-destaque-hover);
     transform: translateY(-2px);
     box-shadow: var(--sombra-btn-hover);
+    transition: 0.9s ease;
 }
 
 .footer-conteudo h3 {
@@ -406,12 +416,14 @@
     letter-spacing: 0.08em;
     color: var(--cor-destaque-ativo);
     margin-bottom: 16px;
+    transition: 0.9s ease;
 }
 
 .footer-navegacao ul {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    transition: 0.9s ease;
 }
 
 .footer-navegacao a {
@@ -420,12 +432,14 @@
     font-size: var(--texto-sm);
     font-weight: 600;
     transition: color var(--transicao-rapida), transform var(--transicao-rapida);
+    transition: 0.9s ease;
 }
 
 .footer-navegacao a:hover,
 .footer-navegacao a:focus-visible {
     color: var(--cor-destaque-principal-light);
     transform: translateX(4px);
+    transition: 0.9s ease;
 }
 
 .footer-contato p,
@@ -434,12 +448,14 @@
     font-size: var(--texto-sm);
     line-height: 1.6;
     margin-bottom: 8px;
+    transition: 0.9s ease;
 }
 
 .footer-contato p {
     display: flex;
     align-items: baseline;
     gap: 10px;
+    transition: 0.9s ease;
 }
 
 .footer-contato i {
@@ -447,20 +463,24 @@
     width: 16px;
     text-align: center;
     flex-shrink: 0;
+    transition: 0.9s ease;
 }
 
 .footer-contato .footer-cidade {
     padding-left: 26px;
     margin-top: -4px;
+    transition: 0.9s ease;
 }
 
 .footer-titulo-redes {
     margin-top: 22px;
+    transition: 0.9s ease;
 }
 
 .footer-icones {
     display: flex;
     gap: 12px;
+    transition: 0.9s ease;
 }
 
 .footer-icones a {
@@ -479,6 +499,7 @@
         color var(--transicao-padrao),
         border-color var(--transicao-padrao),
         transform var(--transicao-rapida);
+        transition: 0.9s ease;
 }
 
 .footer-icones a:hover,
@@ -487,6 +508,7 @@
     border-color: var(--cor-destaque-principal-light);
     color: var(--cor-texto-sobre-destaque);
     transform: translateY(-3px);
+    transition: 0.9s ease;
 }
 
 .footer-final {
@@ -498,6 +520,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    transition: 0.9s ease;
 }
 
 .footer-links-legais {
@@ -505,6 +528,7 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 12px;
+    transition: 0.9s ease;
 }
 
 .footer-links-legais a,
@@ -513,17 +537,20 @@
     font-size: var(--texto-xs);
     font-weight: 600;
     transition: color var(--transicao-rapida);
+    transition: 0.9s ease;
 }
 
 .footer-links-legais a:hover,
 .footer-links-legais a:focus-visible {
     color: var(--cor-destaque-principal-light);
+    transition: 0.9s ease;
 }
 
 .footer-final p {
     color: var(--cor-texto-suave);
     font-size: var(--texto-xs);
     font-weight: 500;
+    transition: 0.9s ease;
 }
 
 /* --------------------------------------------------------------------------
