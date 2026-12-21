@@ -1,12 +1,12 @@
 :root {
 
     --cor-principal-light: #fff1f6;
-    --cor-secundaria-light: #FDA4AF;
+    --cor-secundaria-light: #b94777;
     --cor-tercearia-light: #FBCFE8;
     --cor-destaque-principal-light: #DB2777;
     --cor-destaque-secundario-light: #F472B6;
 
-  
+
     --cor-principal-dark: #421b29;
     --cor-secundaria-dark: #702b40;
     --cor-tercearia-dark: #a64c61;
@@ -30,45 +30,45 @@
     --cor-destaque-ativo: #9d174d;
     --cor-destaque-claro: #fdf2f8;
 
-    
+
     --cor-texto-principal: #2b1721;
     --cor-texto-secundario: #634453;
     --cor-texto-suave: #836172;
     --cor-texto-sobre-destaque: #ffffff;
 
-  
+
     --cor-borda-suave: #f6d5e4;
     --cor-borda-media: #f0b6d0;
     --cor-borda-destaque: rgba(219, 39, 119, 0.35);
 
-   
+
     --sombra-sm: 0 2px 10px rgba(157, 23, 77, 0.07);
     --sombra-md: 0 10px 28px rgba(157, 23, 77, 0.10);
     --sombra-lg: 0 18px 42px rgba(157, 23, 77, 0.15);
     --sombra-btn: 0 6px 18px rgba(219, 39, 119, 0.26);
     --sombra-btn-hover: 0 10px 24px rgba(190, 24, 93, 0.34);
 
-  
+
     --fonte-titulo: 'Playfair Display', Georgia, 'Times New Roman', serif;
     --fonte-corpo: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
-    --texto-xs: 0.8125rem;  
-    --texto-sm: 0.9375rem;   
-    --texto-base: 1rem;     
-    --texto-md: 1.125rem;    
-    --texto-lg: 1.375rem;   
+    --texto-xs: 0.8125rem;
+    --texto-sm: 0.9375rem;
+    --texto-base: 1rem;
+    --texto-md: 1.125rem;
+    --texto-lg: 1.375rem;
     --texto-xl: clamp(1.75rem, 3vw, 2.35rem);
     --texto-hero: clamp(2.5rem, 6vw, 4.5rem);
 
-   
-    --espaco-xs: 0.5rem;     
-    --espaco-sm: 0.75rem;   
-    --espaco-md: 1.25rem;   
-    --espaco-lg: 2rem;     
-    --espaco-xl: 3.5rem;    
-    --espaco-2xl: 5rem;     
 
-   
+    --espaco-xs: 0.5rem;
+    --espaco-sm: 0.75rem;
+    --espaco-md: 1.25rem;
+    --espaco-lg: 2rem;
+    --espaco-xl: 3.5rem;
+    --espaco-2xl: 5rem;
+
+
     --altura-cabecalho: 72px;
     --largura-container: 1200px;
     --padding-lateral: clamp(1rem, 4vw, 2rem);
@@ -82,12 +82,9 @@
     --transicao-rapida: 0.6s ease;
     --transicao-padrao: 0.7s cubic-bezier(0.25, 0.8, 0.25, 1);
     --transicao-suave: 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
-   
+
     --z-base: 1;
     --z-header: 1000;
     --z-overlay: 1100;
     --z-sidebar: 1200;
 }
-
-
- 

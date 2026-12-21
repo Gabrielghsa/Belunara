@@ -219,6 +219,7 @@
     transition:
         transform var(--transicao-suave),
         visibility var(--transicao-suave);
+        transition: 0.9s ease;
 }
 
 #sidebar.sidebar-aberto {

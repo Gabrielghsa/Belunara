@@ -240,3 +240,241 @@
     color: var(--cor-texto-secundario);
     transition: 0.9s ease;
 }
+
+
+#popup_agendamento[hidden] {
+    display: none !important;
+}
+
+body.popup_ativo {
+    overflow: hidden;
+}
+
+#popup_agendamento {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--espaco-sm);
+    box-sizing: border-box;
+    background-color: var(--cor-overlay);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: var(--z-overlay);
+    overflow: hidden;
+}
+
+
+.popup_conteudo {
+    width: 100%;
+    max-width: 750px;
+    max-height: 100%;
+    padding: var(--espaco-md) var(--espaco-lg);
+    box-sizing: border-box;
+    background-color: var(--cor-fundo-pagina);
+    color: var(--cor-texto-principal);
+    font-family: var(--fonte-corpo);
+    border-radius: var(--raio-md);
+    box-shadow: var(--sombra-lg);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.popup_cabecalho {
+    margin-bottom: var(--espaco-md);
+}
+
+.popup_cabecalho h1 {
+    margin: 0 0 var(--espaco-xs);
+
+    text-align: center;
+    font-family: var(--fonte-titulo);
+    font-size: var(--texto-xl);
+    color: var(--cor-texto-principal);
+}
+
+.popup_cabecalho p {
+    margin: 0;
+
+    text-align: center;
+    font-size: var(--texto-sm);
+    color: var(--cor-texto-principal);
+}
+
+.popup_corpo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco-sm);
+}
+
+.agendamento_informacoes,
+.agendamento_detalhes {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco-sm);
+}
+
+
+.agendamento_informacoes > div,
+.grupo_campo_agendamento {
+    padding: var(--espaco-sm);
+    border: 1px solid var(--cor-borda-media);
+    border-radius: var(--raio-md);
+    background-color: var(--cor-superficie);
+}
+
+.grupo_campo_agendamento h3 {
+    margin: 0 0 var(--espaco-sm);
+    font-size: var(--texto-md);
+    color: var(--cor-texto-principal);
+}
+
+
+.campo_servico,
+.campo_duracao,
+.campo_preco,
+.campos_data_horario,
+.campo_horario {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco-xs);
+}
+
+.campo_servico label,
+.campo_duracao label,
+.campo_preco label,
+.campos_data_horario label,
+.campo_horario label {
+    font-size: var(--texto-base);
+    font-weight: 600;
+    color: var(--cor-texto-principal);
+}
+
+.campos_data_horario,
+.campo_horario {
+    min-width: 0;
+}
+
+.popup_conteudo input,
+.popup_conteudo select,
+.popup_conteudo textarea {
+    width: 100%;
+    padding: var(--espaco-sm);
+    box-sizing: border-box;
+    background-color: var(--cor-borda-suave);
+    color: var(--cor-texto-principal);
+    border: 1px solid var(--cor-borda-media);
+    border-radius: var(--raio-sm);
+    font-family: var(--fonte-corpo);
+    font-size: var(--texto-sm);
+    transition: var(--transicao-suave);
+}
+
+.popup_conteudo input:focus,
+.popup_conteudo select:focus,
+.popup_conteudo textarea:focus {
+    outline: none;
+    border-color: var(--cor-superficie-rosa);
+    box-shadow: 0 0 0 3px var(--cor-borda-destaque);
+}
+
+.popup_conteudo input::placeholder,
+.popup_conteudo textarea::placeholder {
+    color: var(--cor-texto-suave);
+    opacity: 1;
+}
+
+.popup_conteudo textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.popup_conteudo select {
+    cursor: pointer;
+}
+
+.area_botao_confirmacao {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+
+    gap: var(--espaco-sm);
+    margin-top: var(--espaco-md);
+}
+
+
+#btn_voltar,
+#btn_confirmar_agendamento,
+#btn_editar_agendamento,
+#btn_cancelar_agendamento {
+    padding: var(--espaco-sm) var(--espaco-md);
+    border: 1px solid var(--cor-borda-destaque);
+    border-radius: var(--raio-sm);
+    font-family: var(--fonte-corpo);
+    font-size: var(--texto-sm);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transicao-suave);
+    background-color: var(--cor-secundaria-light);
+    color: var(--cor-texto-sobre-destaque);
+    border-color: var(--cor-borda-suave);
+    box-shadow: var(--sombra-btn);
+}
+
+
+
+/* #btn_voltar,
+#btn_editar_agendamento,
+#btn_cancelar_agendamento {
+    background-color: transparent;
+    color: var(--cor-texto-principal);
+}
+ */
+
+#btn_confirmar_agendamento:hover,
+#btn_voltar:hover,
+#btn_editar_agendamento:hover,
+#btn_cancelar_agendamento:hover {
+    background-color: var(--cor-borda-suave);
+    border-color: var(--cor-borda-media);
+    color: var(--cor-texto-principal);
+}
+
+
+@media (max-width: 750px) {
+
+    .popup_conteudo {
+        padding: var(--espaco-md);
+    }
+
+    .popup_cabecalho h1 {
+        font-size: var(--texto-lg);
+    }
+
+    .popup_cabecalho p {
+        font-size: var(--texto-sm);
+    }
+}
+
+@media (max-width: 480px) {
+
+    #popup_agendamento {
+        padding: var(--espaco-xs);
+    }
+
+    .popup_conteudo {
+        padding: var(--espaco-sm);
+    }
+
+    .area_botao_confirmacao {
+        flex-direction: column;
+    }
+
+    .area_botao_confirmacao button {
+        width: 100%;
+    }
+}

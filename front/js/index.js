@@ -32,7 +32,7 @@
         });
     }
 
-    function fecharSidebar(retornarFoco = true) {
+    function fecharSidebar(retornarFoco = false) {
         if (!menuAberto) {
             return;
         }
@@ -82,16 +82,38 @@
 
 //switch mode
 
-const iconeTema = document.getElementById('icone-tema')
-const toggle = document.getElementById('toggle')
+const iconeTema = document.querySelectorAll('.icone-tema')
+const toggle = document.querySelectorAll('.toggle')
 const theme = window.localStorage.getItem('theme')
 
-if(theme === 'dark'){
+if(theme === 'dark')
     document.body.classList.add('dark')
-    iconeTema.classList.replace('fa-moon', 'fa-sun')
+else
+    document.body.classList.remove('dark')
+
+
+function atualizarIconeTema(){
+    const temaEscuro = document.body.classList.contains('dark')
+    iconeTema.forEach(icone =>{
+        icone.classList.toggle('fa-sun', temaEscuro)
+        icone.classList.toggle('fa-moon', !temaEscuro)
+    })
 }
 
-toggle.addEventListener('click', ()=>{
+atualizarIconeTema()
+
+toggle.forEach(botao =>{
+    botao.addEventListener('click', ()=>{
+        document.body.classList.toggle('dark')
+        const temaEscuro = document.body.classList.contains('dark')
+        localStorage.setItem('theme', temaEscuro ? 'dark' : 'light')
+        atualizarIconeTema()
+    })
+})
+
+
+
+/* toggle.addEventListener('click', ()=>{
     document.body.classList.toggle('dark')
     if(document.body.classList.contains('dark')){
         window.localStorage.setItem('theme', 'dark')
@@ -101,7 +123,7 @@ toggle.addEventListener('click', ()=>{
         iconeTema.classList.replace('fa-sun', 'fa-moon')
     }
 
-})
+}) */
 
 const parametro = new URLSearchParams(window.location.search)
 const nomeServico = parametro.get('servico')
@@ -146,3 +168,74 @@ if(nomeServico && descricao){
 }
    
 
+
+/* const popup = document.getElementById('popup_agendamento')
+const btnAgendar = document.getElementById('btn_agendamento')
+const btnVoltar = document.getElementById('btn_voltar')
+
+function abrirPopup(){
+    popup.hidden = false;
+    document.body.classList.add('popup_ativo')
+}
+
+function fecharPopup(){
+    popup.hidden = true;
+    document.body.classList.remove('popup_ativo')
+}
+
+if(btnAgendar && popup)
+    btnAgendar.addEventListener('click', abrirPopup);
+if(btnVoltar && popup)
+    btnVoltar.addEventListener('click', fecharPopup); */
+
+
+/* const popup = document.getElementById('popup_agendamento');
+const btnVoltar = document.getElementById('btn_voltar');
+
+function abrirPopup() {
+    popup.hidden = false;
+    document.body.classList.add('popup_ativo');
+}
+
+function fecharPopup() {
+    popup.hidden = true;
+    document.body.classList.remove('popup_ativo');
+
+    history.replaceState(null, '', window.location.pathname);
+}
+
+// Verifica se veio da página de serviço
+if (popup && window.location.hash === '#popup_agendamento') {
+    
+    abrirPopup();
+}
+
+// Fechar popup
+if (btnVoltar) {
+    btnVoltar.addEventListener('click', fecharPopup);
+} */
+
+const popup = document.getElementById('popup_agendamento');
+const btnAgendar = document.getElementById('btn_agendamento');
+const btnVoltar = document.getElementById('btn_voltar');
+const bntBannerServico = document.getElementById('banner-agendar')
+
+function abrirPopup() {
+    popup.hidden = false;
+    document.body.classList.add('popup_ativo');
+}
+
+function fecharPopup() {
+    popup.hidden = true;
+    document.body.classList.remove('popup_ativo');
+}
+
+if (btnAgendar || bntBannerServico && popup) {
+    btnAgendar.addEventListener('click', abrirPopup);
+    bntBannerServico.addEventListener('click', abrirPopup);
+}
+
+if (btnVoltar || bntBannerServico && popup) {
+    btnVoltar.addEventListener('click', fecharPopup);
+    bntBannerServico.addEventListener('click', fecharPopup);
+}
