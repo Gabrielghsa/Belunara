@@ -149,10 +149,6 @@ button:focus-visible,
     border: 0;
 }
 
-/*Switch mode*/
-.dark{
-
-}
 
 /* Respeito à preferência do usuário por redução de movimento */
 @media (prefers-reduced-motion: reduce) {
