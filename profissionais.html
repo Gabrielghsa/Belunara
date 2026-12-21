@@ -39,7 +39,8 @@
                     <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
                     <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
                     <!-- <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li> -->
-                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                    <li><a class="cabecalho_nav__links" href="index.html#servicos">Serviços</a></li>
+                    <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
             </ul>
 
             <div class="cabecalho-acoes">
@@ -47,8 +48,8 @@
                 <a class="link-perfil" href="#contato" aria-label="Acessar perfil e informações de contato">
                     <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
                 </a>
-                <button id="toggle" class="link-perfil">
-                    <i id="icone-tema" class="fa-solid fa-moon"></i>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
                 </button>
             </div>
 
@@ -65,20 +66,23 @@
     <aside id="sidebar" aria-label="Menu lateral de navegação" aria-hidden="true">
         <div class="sidebar-inner">
             <div class="sidebar_header">
-                <span class="sidebar-titulo">Belunara</span>
+                <!-- <span class="sidebar-titulo">Belunara</span> -->
                 <button type="button" id="btn-fechar-sidebar" class="sidebar_botao__fechar"
                     aria-label="Fechar menu de navegação">
                     <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+                 <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
                 </button>
             </div>
 
             <nav aria-label="Links do menu lateral">
                 <ul id="sidebar_ul">
                     <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
-                    <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
-                    <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
-                    <!-- <li><a class="cabecalho_nav__links" href="servicos.html">Serviços</a></li> -->
-                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                    <!-- <li><a class="cabecalho_nav__links" href="#categorias">Categorias</a></li> -->
+                    <li><a class="cabecalho_nav__links" href="#profissionais">Profissionais</a></li>
+                    <li><a class="cabecalho_nav__links" href="index.html#servicos">Serviços</a></li>
+                    <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
                 </ul>
             </nav>
 
@@ -102,6 +106,9 @@
                 <div class="hero-conteudo">
                     <span class="hero-etiqueta">Salão de Beleza Feminina</span>
                     <h1 id="hero-titulo" class="hero-titulo">Nossos Profissionais</h1>
+                    <div class="hero-acoes">
+                        <a href="index.html" class="btn btn-secundario">Voltar</a>
+                    </div>
                     <p class="hero-descricao"></p>
 
                     <nav class="hero-redes" aria-label="Redes sociais do Belunara">
@@ -128,7 +135,7 @@
             </div>
         </section>
 
-        <section id="categorias" class="secao-home" aria-labelledby="titulo-categorias">
+        <section id="profissionais" class="secao-home" aria-labelledby="titulo-categorias">
             <div class="container">
                 <header class="secao-cabecalho">
                     <span class="secao-tag">Nossa Equipe</span>

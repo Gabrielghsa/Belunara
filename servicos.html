@@ -34,7 +34,8 @@
                 <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
                 <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
                 <!-- <li><a class="cabecalho_nav__links" href="servicos.html">Serviços</a></li> -->
-                <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                <li><a class="cabecalho_nav__links" href="index.html#servicos">Serviços</a></li>
+                <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
             </ul>
 
              <div class="cabecalho-acoes">
@@ -42,8 +43,8 @@
                 <a class="link-perfil" href="#contato" aria-label="Acessar perfil e informações de contato">
                     <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
                 </a>
-                <button id="toggle" class="link-perfil">
-                    <i id="icone-tema" class="fa-solid fa-moon"></i>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
                 </button>
             </div>
             <button type="button" id="botao_abrir_sidebar" aria-label="Abrir menu de navegação" aria-expanded="false"
@@ -58,25 +59,28 @@
     <aside id="sidebar" aria-label="Menu lateral de navegação" aria-hidden="true">
         <div class="sidebar-inner">
             <div class="sidebar_header">
-                <span class="sidebar-titulo">Belunara</span>
+                <!-- <span class="sidebar-titulo">Belunara</span> -->
                 <button type="button" id="btn-fechar-sidebar" class="sidebar_botao__fechar"
                     aria-label="Fechar menu de navegação">
                     <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
                 </button>
             </div>
 
             <nav aria-label="Links do menu lateral">
                 <ul id="sidebar_ul">
                     <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
-                    <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
+                    <li><a class="cabecalho_nav__links" href="#categorias">Categorias</a></li>
                     <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
-                    <!-- <li><a class="cabecalho_nav__links" href="servicos.html">Serviços</a></li> -->
-                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                    <li><a class="cabecalho_nav__links" href="index.html#servicos">Serviços</a></li>
+                    <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
                 </ul>
             </nav>
 
             <div class="sidebar-rodape">
-                <a class="link-agendar" href="#servicos">Agendar horário</a>
+                <a class="link-agendar"  href="#servicos">Agendar horário</a>
                 <a class="sidebar-perfil-link" href="#contato">
                     <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
                     <span>Minha Conta</span>
@@ -98,8 +102,8 @@
                     <p class="hero-descricao"></p>
 
                     <div class="hero-acoes">
-                        <a href="#servicos" class="btn btn-primario">Agendar horário</a>
-                        <a href="#profissionais" class="btn btn-secundario">Conhecer equipe</a>
+                        <a id="banner-agendar" href="index.html" class="btn btn-primario">Voltar</a>
+                        <a href="profissionais.html" class="btn btn-secundario">Conhecer equipe</a>
                     </div>
 
                     <nav class="hero-redes" aria-label="Redes sociais do Belunara">
@@ -148,13 +152,86 @@
                             </li>
                         </ul>
 
-                        <a href="#servicos" class="btn btn-primario">Agendar</a>
+                        <button id="btn_agendamento" class="btn btn-primario">Agendar</button>
                     </div>
 
                     <div class="profissionais-midia">
                         <img id="img-detalhesServico" src="" alt="Espaço de atendimento do salão Belunara com espelho amplo e cadeiras em tom rosa" loading="lazy" decoding="async" width="1200" height="800">
                     </div>
                 </div>
+            </div>
+        </section>
+
+         <section id="popup_agendamento" class="secao-home" hidden>
+            <div class="popup_conteudo">
+
+                <div class="popup_cabecalho">
+                    <h1>Agendamento</h1>
+                    <p>Confira todas as informações antes de concluir</p>
+                </div>
+
+                <form id="form_agendamento">
+                    <div class="popup_corpo">
+                        <section class="agendamento_informacoes">
+                            <div class="campo_servico">
+                                <label for="servico_agendamento">Serviço escolhido</label>
+                                <input type="text" id="servico_agendamento" placeholder="Serviço" >
+                            </div>
+
+                            <div class="campo_duracao">
+                                <label for="servico_duracao">Duração média</label>
+                                <input type="text" id="servico_duracao" placeholder="40 min" readonly>
+                            </div>
+
+                            <div class="campo_preco">
+                                <label for="servico_preco">Total a pagar</label>
+                                <input type="text" id="servico_preco" placeholder="R$ 0,00" readonly>
+                            </div>
+                        </section>
+
+                        <section class="agendamento_detalhes">
+                            <div class="grupo_campo_agendamento">
+                                <h3>Data e Horário</h3>
+                                <div class="campos_data_horario">
+
+                                    <div class="campo_data">
+                                        <label for="data_agendamento">Data</label>
+                                        <input type="date" id="data_agendamento" required>
+                                    </div>
+
+                                    <div class="campo_horario">
+                                        <label for="horario_agendamento">Horário escolhido</label>
+                                        <input type="text" id="horario_agendamento"
+                                            placeholder="Selecione um horário abaixo" readonly required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grupo_campo_agendamento">
+                                <h3>Observações do Cliente</h3>
+                                <p id="data_selecionada"></p>
+                                <textarea id="observacao_agendamento" maxlength="180"
+                                    placeholder="Sem observações"></textarea>
+                            </div>
+
+                            <div class="grupo_campo_agendamento">
+                                <h3>Horários disponíveis</h3>
+                                <div id="lista_horarios">
+                                    <!-- Os horários serão inseridos pelo JavaScript -->
+                                </div>
+                            </div>
+                        </section>
+
+                    </div>
+
+                    <div class="area_botao_confirmacao">
+                        <button type="button" class="link-agendar" id="btn_voltar">Voltar</button>
+                        <button type="submit" class="link-agendar" id="btn_confirmar_agendamento">Confirmar informações</button>
+                        <button type="button" class="link-agendar" id="btn_editar_agendamento">Editar</button>
+                        <button type="button" class="link-agendar" id="btn_cancelar_agendamento">Cancelar</button>
+                    </div>
+
+                </form>
             </div>
         </section>
 

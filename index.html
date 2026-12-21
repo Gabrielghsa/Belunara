@@ -29,16 +29,17 @@
     <header id="cabecalho">
         <nav id="cabecalho_nav" class="container" aria-label="Navegação principal">
             <a class="cabecalho-marca" href="#inicio" aria-label="Belunara — Voltar ao início">
-                <img id="cabecalho_nav__logo" src="front/imgs/logo-temp.jpg" alt="Logotipo Belunara" width="44" height="44">
+                <img id="cabecalho_nav__logo" src="front/imgs/logo-temp.jpg" alt="Logotipo Belunara" width="44"
+                    height="44">
                 <span class="cabecalho-marca__nome">Belunara</span>
             </a>
 
             <ul id="cabecalho_nav__ul">
-               <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
-                    <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
-                    <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
-                    <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li>
-                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
+                <li><a class="cabecalho_nav__links" href="#categorias">Categorias</a></li>
+                <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
+                <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li>
+                <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
             </ul>
 
             <div class="cabecalho-acoes">
@@ -46,8 +47,8 @@
                 <a class="link-perfil" href="#contato" aria-label="Acessar perfil e informações de contato">
                     <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
                 </a>
-                <button id="toggle" class="link-perfil">
-                    <i id="icone-tema" class="fa-solid fa-moon"></i>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
                 </button>
             </div>
 
@@ -64,20 +65,23 @@
     <aside id="sidebar" aria-label="Menu lateral de navegação" aria-hidden="true">
         <div class="sidebar-inner">
             <div class="sidebar_header">
-                <span class="sidebar-titulo">Belunara</span>
+               <!--  <span class="sidebar-titulo">Belunara</span> -->
                 <button type="button" id="btn-fechar-sidebar" class="sidebar_botao__fechar"
                     aria-label="Fechar menu de navegação">
                     <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
                 </button>
             </div>
 
             <nav aria-label="Links do menu lateral">
                 <ul id="sidebar_ul">
-                    <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
-                    <li><a class="cabecalho_nav__links" href="index.html">Categorias</a></li>
+                   <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
+                    <li><a class="cabecalho_nav__links" href="#categorias">Categorias</a></li>
                     <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
-                    <!-- <li><a class="cabecalho_nav__links" href="servicos.html">Serviços</a></li> -->
-                    <li><a class="cabecalho_nav__links" href="contato.html">Contato</a></li>
+                    <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li>
+                    <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
                 </ul>
             </nav>
 
@@ -108,7 +112,7 @@
 
                     <div class="hero-acoes">
                         <a href="#servicos" class="btn btn-primario">Agendar horário</a>
-                        <a href="#profissionais" class="btn btn-secundario">Conhecer equipe</a>
+                        <a href="profissionais.html" class="btn btn-secundario">Conhecer equipe</a>
                     </div>
 
                     <nav class="hero-redes" aria-label="Redes sociais do Belunara">
@@ -193,7 +197,7 @@
                         <div class="card-conteudo">
                             <h3 class="card-titulo">Alisamento</h3>
                             <p class="card-categoria-desc">Fios alinhados, macios e com brilho duradouro.</p>
-                            
+
                         </div>
                     </article>
 
@@ -212,8 +216,8 @@
                     <article class="card card--categoria">
                         <div class="card-media">
                             <img class="card-img" src="front/imgs/escova.jpg"
-                                alt="Profissional modelando cabelo com escova e secador" loading="lazy"
-                                decoding="async" width="960" height="641">
+                                alt="Profissional modelando cabelo com escova e secador" loading="lazy" decoding="async"
+                                width="960" height="641">
                         </div>
                         <div class="card-conteudo">
                             <h3 class="card-titulo">Escova &amp; Modelagem</h3>
@@ -325,7 +329,8 @@
                             </p>
                             <div class="card-rodape">
                                 <p class="card-preco">A partir de R$ 120</p>
-                                <a href="servicos.html?servico=Alisamento" class="btn-card" aria-label="Agendar serviço de Alisamento">
+                                <a href="servicos.html?servico=Alisamento" class="btn-card"
+                                    aria-label="Agendar serviço de Alisamento">
                                     Detalhes
                                 </a>
                             </div>
@@ -346,7 +351,8 @@
                             </p>
                             <div class="card-rodape">
                                 <p class="card-preco">A partir de R$ 210</p>
-                                <a href="servicos.html?servico=Cachos" class="btn-card" aria-label="Agendar serviço de Alisamento">
+                                <a href="servicos.html?servico=Cachos" class="btn-card"
+                                    aria-label="Agendar serviço de Alisamento">
                                     Detalhes
                                 </a>
                             </div>
@@ -367,7 +373,8 @@
                             </p>
                             <div class="card-rodape">
                                 <p class="card-preco">A partir de R$ 190</p>
-                                <a href="servicos.html?servico=Escova" class="btn-card" aria-label="Agendar serviço de Alisamento">
+                                <a href="servicos.html?servico=Escova" class="btn-card"
+                                    aria-label="Agendar serviço de Alisamento">
                                     Detalhes
                                 </a>
                             </div>
@@ -388,7 +395,8 @@
                             </p>
                             <div class="card-rodape">
                                 <p class="card-preco">A partir de R$ 110</p>
-                                <a href="servicos.html?servico=Hidratação" class="btn-card" aria-label="Agendar serviço de Alisamento">
+                                <a href="servicos.html?servico=Hidratação" class="btn-card"
+                                    aria-label="Agendar serviço de Alisamento">
                                     Detalhes
                                 </a>
                             </div>
@@ -408,7 +416,8 @@
                             </p>
                             <div class="card-rodape">
                                 <p class="card-preco">A partir de R$ 100</p>
-                                <a href="servicos.html?servico=Design de Sombrancelha" class="btn-card" aria-label="Agendar serviço de Alisamento">
+                                <a href="servicos.html?servico=Design de Sombrancelha" class="btn-card"
+                                    aria-label="Agendar serviço de Alisamento">
                                     Detalhes
                                 </a>
                             </div>
@@ -428,7 +437,8 @@
                             </p>
                             <div class="card-rodape">
                                 <p class="card-preco">A partir de R$ 260</p>
-                                <a href="servicos.html?servico=Ritual Belunara" class="btn-card" aria-label="Agendar serviço de Alisamento">
+                                <a href="servicos.html?servico=Ritual Belunara" class="btn-card"
+                                    aria-label="Agendar serviço de Alisamento">
                                     Detalhes
                                 </a>
                             </div>
