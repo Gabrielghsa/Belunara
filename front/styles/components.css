@@ -342,6 +342,7 @@ body.popup_ativo {
     display: flex;
     flex-direction: column;
     gap: var(--espaco-xs);
+    
 }
 
 .campo_servico label,
@@ -365,7 +366,7 @@ body.popup_ativo {
     width: 100%;
     padding: var(--espaco-sm);
     box-sizing: border-box;
-    background-color: var(--cor-borda-suave);
+    background-color: var(--cor-borda-suave-input);
     color: var(--cor-texto-principal);
     border: 1px solid var(--cor-borda-media);
     border-radius: var(--raio-sm);
@@ -384,7 +385,7 @@ body.popup_ativo {
 
 .popup_conteudo input::placeholder,
 .popup_conteudo textarea::placeholder {
-    color: var(--cor-texto-suave);
+    color: var(--cor-texto-principal);
     opacity: 1;
 }
 

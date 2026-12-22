@@ -34,6 +34,7 @@ body.dark {
     --cor-superficie-rosa: var(--cor-secundaria-dark);
     --cor-header-fundo: rgba(66, 27, 41, 0.94);
     --cor-overlay: rgba(0, 0, 0, 0.65);
+    
 
 
     --cor-destaque-hover: var(--cor-destaque-secundario-dark);
@@ -49,6 +50,7 @@ body.dark {
     --cor-borda-suave: var(--cor-secundaria-dark);
     --cor-borda-media: var(--cor-tercearia-dark);
     --cor-borda-destaque: var(--cor-destaque-principal-dark);
+    --cor-borda-suave-input: var(--cor-secundaria-dark-input);
 
 
     --sombra-sm: 0 2px 10px rgba(0, 0, 0, 0.18);

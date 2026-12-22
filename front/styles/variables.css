@@ -19,6 +19,8 @@
     --hero-gradiente-transicao: rgba(255, 241, 246, 0.35);
     --hero-gradiente-fim: rgba(255, 241, 246, 0.10);
 
+    --cor-secundaria-dark-input:#5f2b3abb;
+
     --cor-fundo-pagina: var(--cor-principal-light);
     --cor-superficie: #ffffff;
     --cor-superficie-suave: #fff7fa;
@@ -40,6 +42,7 @@
     --cor-borda-suave: #f6d5e4;
     --cor-borda-media: #f0b6d0;
     --cor-borda-destaque: rgba(219, 39, 119, 0.35);
+    --cor-borda-suave-input: #f6d5e479;
 
 
     --sombra-sm: 0 2px 10px rgba(157, 23, 77, 0.07);
