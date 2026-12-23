@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Belunara — Salão de beleza feminino. Conheça nossos serviços, profissionais e agende seu momento de cuidado.">
+    <title>Belunara — Beleza Feminina</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DB2777'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='bold' fill='%23ffffff'%3EB%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="front/styles/base.css">
+    <link rel="stylesheet" href="front/styles/variables.css">
+    <link rel="stylesheet" href="front/styles/layout.css">
+    <link rel="stylesheet" href="front/styles/components.css">
+    <link rel="stylesheet" href="front/styles/home.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <header id="cabecalho">
+        <nav id="cabecalho_nav" class="container" aria-label="Navegação principal">
+            <a class="cabecalho-marca" href="#inicio" aria-label="Belunara — Voltar ao início">
+                <img id="cabecalho_nav__logo" src="front/imgs/logo-temp.jpg" alt="Logotipo Belunara" width="44"
+                    height="44">
+                <span class="cabecalho-marca__nome">Belunara</span>
+            </a>
+
+            <ul id="cabecalho_nav__ul">
+                <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
+                <li><a class="cabecalho_nav__links" href="#categorias">Categorias</a></li>
+                <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
+                <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li>
+                <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
+            </ul>
+
+            <div class="cabecalho-acoes">
+                <a class="link-agendar" href="#servicos">Agendar</a>
+                <a class="link-perfil" href="#contato" aria-label="Acessar perfil e informações de contato">
+                    <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                </a>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
+                </button>
+            </div>
+
+
+            <button type="button" id="botao_abrir_sidebar" aria-label="Abrir menu de navegação" aria-expanded="false"
+                aria-controls="sidebar">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <aside id="sidebar" aria-label="Menu lateral de navegação" aria-hidden="true">
+        <div class="sidebar-inner">
+            <div class="sidebar_header">
+               <!--  <span class="sidebar-titulo">Belunara</span> -->
+                <button type="button" id="btn-fechar-sidebar" class="sidebar_botao__fechar"
+                    aria-label="Fechar menu de navegação">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+                <button class="link-perfil toggle">
+                    <i class="fa-solid fa-moon icone-tema"></i>
+                </button>
+            </div>
+
+            <nav aria-label="Links do menu lateral">
+                <ul id="sidebar_ul">
+                   <li><a class="cabecalho_nav__links" href="index.html">Início</a></li>
+                    <li><a class="cabecalho_nav__links" href="#categorias">Categorias</a></li>
+                    <li><a class="cabecalho_nav__links" href="profissionais.html">Profissionais</a></li>
+                    <li><a class="cabecalho_nav__links" href="#servicos">Serviços</a></li>
+                    <li><a class="cabecalho_nav__links" href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-rodape">
+                <a class="link-agendar" href="#servicos">Agendar horário</a>
+                <a class="sidebar-perfil-link" href="#contato">
+                    <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                    <span>Minha Conta</span>
+                </a>
+            </div>
+        </div>
+    </aside>
+    
+    <script src="front/js/index.js" defer></script>
+</body>
+</html>
